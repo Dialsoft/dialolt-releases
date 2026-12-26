@@ -1,0 +1,96 @@
+DIALOLT  Quest for the Holy Grail for The Major BBS v10   Install Guide v1.0.1
+==============================================================================
+
+A role-playing world for many callers at a time, in ANSI.
+After Oltima 2000, The Quest for the Holy Grail (1993), by Tessier
+Technologies, Inc.  This version by Marc (Dialsoft) and Claude (Anthropic AI).
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).
+- Nothing else.  No runtimes, no activation code, no trial period.
+- Callers need ANSI turned on (any ANSI-BBS terminal; RIP terminals too).
+
+UPGRADING
+Do the same as below, over the old version.  Characters, high scores and the
+settings made on the setup screens are kept.  The installer also carries
+your CNF changes over to the new DIALOLT.MSG, and keeps the old file in
+DIALOLT\BACKUP.  The zip does not: with it, set them again.
+Characters of Oltima 2000 from 1993 can't be used; everybody starts new.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALOLT-v1.0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.  The installer will
+   not continue while the BBS is running.
+4. Add the game to a menu (see below) and start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALOLT-v1.0.1.zip into C:\BBSV10, keeping folders.
+3. Add the game to a menu (see below) and start the BBS.
+
+ADD IT TO A MENU
+The BBS only loads a module while a Menu Tree page uses it.  Add a module
+page for "Quest for the Holy Grail" (for example under your games menu).  If
+the offline editor doesn't list it, add the page with Menu Magician while the
+BBS is running.  The audit trail shows DIALOLT LOADED at startup.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALOLT.DLL   the game
+    DIALOLT.MDF   module definition
+    DIALOLT.MSG   options and text (the BBS builds DIALOLT.MCV from it)
+In C:\BBSV10\DIALOLT:
+    DIALOLT.WLD   the world: maps and creatures.  The game needs it.
+    DIALOLT.TXT   this guide        DIALOLT.RLN  release notes
+    DIALMRG.EXE   carries your edits of DIALOLT.MSG over on an update
+    DIALUNIN.EXE  uninstaller, DIALINST.LOG what Setup did (installer only)
+Created by the game (in C:\BBSV10\DIALOLT):
+    DIALOLT.DAT   characters        DIALOLT.SCO  high scores
+    DIALOLT.CFG   settings          DIALOLT.LOG  only if turned on
+
+FIRST LOOK
+P plays.  The first time, C makes a character: a name, a class, a race, and
+30 points for the abilities.  I on the main menu, or H in the game, explains
+everything in nine short pages.
+
+    Arrows, 1-9  walk               E  enter a town or castle
+    A  attack, then a direction     P  purchase, standing on a shop's sign
+    L  look at somebody             R  ready a weapon
+    T  talk                         X  exit
+
+SYSOP SETTINGS
+On the main menu, holders of the CFGKEY key (default SYSOP) have:
+    1  The world: creatures, gold, experience, shops, jail, death, start
+    2  Spells and players: how long spells last, fights between players, talk
+    3  Look and access: title, key to play, limits, map symbols, audit
+Changes are kept in DIALOLT\DIALOLT.CFG and work at once; nobody has to
+leave the game.  The same settings, with an explanation of each, are in
+DIALOLT.MSG (CNF, pages that begin with DIALOLT).  Set "Let the setup screens
+override these?" to NO to use only the CNF values.
+
+IF SOMETHING IS WRONG
+- DIALOLT OLD DIALOLT.MSG in the audit trail: a DIALOLT.MSG from another
+  version is in the BBS folder.  Install the one from this release.
+- DIALOLT IS OFF: the world file DIALOLT\DIALOLT.WLD is missing or damaged.
+  Install again; characters are not touched.
+- DIALOLT SCORES DAMAGED: the high scores could not be read.  The file was
+  renamed DIALOLT.SCO.BAD and a new list began.
+- A caller doesn't see the smiling face in the middle of the map: set "You
+  on the map" and "You, riding" on setup page 3 to 64, an @ sign.
+
+UNINSTALL
+Settings > Apps > DIALOLT > Uninstall, with the BBS shut down, or delete the
+files listed above.  Remove the menu page.
+
+SOURCES
+The source and data of Oltima 2000; The Major BBS v10 module SDK and
+Developer's Guide; the GSBL Windows Programmer's Guide; MBBSEmu (MSG
+numbering); ECMA-48 (ANSI); code page 437; CRC-32 from RFC 1952.
+
+CREDITS
+Oltima 2000 (1993): Tessier Technologies, Inc. - the game, its world, art and
+rules.  DIALOLT: Marc (Dialsoft) - idea, requirements and testing - and
+Claude (Anthropic AI) - code, builds and tests.
