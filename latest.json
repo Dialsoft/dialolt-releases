@@ -1,0 +1,14 @@
+{
+  "name": "DIALOLT",
+  "description": "Quest for the Holy Grail: a role-playing world for The Major BBS v10",
+  "version": "1.0.1",
+  "tag": "DIALOLT-v1.0.1",
+  "published": "2026-12-26",
+  "setup": "https://github.com/Dialsoft/dialolt-releases/releases/download/DIALOLT-v1.0.1/DIALOLT-v1.0.1-Setup.exe",
+  "setup_size": 422290,
+  "zip": "https://github.com/Dialsoft/dialolt-releases/releases/download/DIALOLT-v1.0.1/DIALOLT-v1.0.1.zip",
+  "zip_size": 166226,
+  "release": "https://github.com/Dialsoft/dialolt-releases/releases/tag/DIALOLT-v1.0.1",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialolt-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialolt-releases/main/INSTALL.TXT"
+}
