@@ -20,6 +20,7 @@ Older versions: [all releases](https://github.com/Dialsoft/dialolt-releases/rele
 - [Manual](https://github.com/Dialsoft/dialolt-releases/raw/main/docs/DIALOLT-Manual.pdf) (PDF): installing, playing, spells, every setting, troubleshooting
 - [Release notes, every version](RELEASE_NOTES.md)
 - [Install guide](INSTALL.TXT)
+- Video and more: [dialsoft.com](https://dialsoft.com/dialolt/)
 
 
 ---
